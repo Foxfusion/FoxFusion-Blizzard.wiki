@@ -15,6 +15,10 @@ labs.foxfusion.net - this page is has a sub page dataneer.foxfusion.net - In the
 * Jupyter Notebook
 * PHP MyAdmin
 
-The third page
+The third page is ai.foxfusion.net
+
+The fourth page is scrape.foxfusion.net
+
+The fifth page is library.foxfusion.net
  
 
