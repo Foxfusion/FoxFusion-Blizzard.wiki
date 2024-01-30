@@ -1,0 +1,2 @@
+# FoxFusion-Blizzard wiki!
+
