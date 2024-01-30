@@ -2,13 +2,13 @@
 
 There are multiple pages
 
-First Page 
-Main Splash Page  - Index.php 
+## The First Page 
+## Main Splash Page  - Index.php 
 
-Navigation Menu
+**Navigation Menu**
 
 
-The second page
+## The Second Page
 labs.foxfusion.net - this page is has a sub page dataneer.foxfusion.net - In the Dataneer page  there is a Hamburger menu. In the Harburger menu there are four items:
 * AirFlow
 * Spark
