@@ -9,12 +9,11 @@ Showcase Parameter contains the image URL point to the image with the image cent
 Showcase h1 Parameter has a font size set to 50 px   
 
  
-/*# File Name: style.css
-# Create Date: 12/06/2023
-# Modified Date: 12/11/2023
-# Author: William Fox
-# Description: CSS Page for Foxfusion.net - Style
-*/
+File Name: style.css
+Create Date: 12/06/2023
+Modified Date: 12/11/2023
+Author: William Fox
+Description: CSS Page for Foxfusion.net - Style
 
 
 *{
