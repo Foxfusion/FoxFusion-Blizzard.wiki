@@ -1,12 +1,12 @@
-Style Sheet for index.php - Style1.css
+# **Style Sheet for index.php - Style1.css**
 File under the path CSS/style1.css - The file style1.css contains a splash image for index.php.
 The showcase tag contains the  splash image. 
-Style1.css contains the following:
+### Style1.css contains the following:
 Margin is set to 0
 Padding is set to 0
-Body contains font of Arial and size of 17  and background of FFFFF which is white 
-Showcase Parameter contains the image URL point to the image with the image centered, height of 100 vh, setup Flex to allow the image to adjust to resolution and size of browser, justify content is set to center and padding is set to 0 20 px
-Showcase h1 Parameter has a font size set to 50 px   
+**Body** contains font of Arial and size of 17  and background of FFFFF which is white 
+**Showcase Parameter** contains the image URL point to the image with the image centered, height of 100 vh, setup Flex to allow the image to adjust to resolution and size of browser, justify content is set to center and padding is set to 0 20 px
+**Showcase h1 Parameter** has a font size set to 50 px   
 
  
 File Name: style.css
